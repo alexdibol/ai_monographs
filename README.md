@@ -1,12 +1,14 @@
 # Integrated Autonomous Intelligence
 
-## A 41-Document Collection on Autonomous Systems, Governed Knowledge, Emergent Agency, and Institutional AI
+## A 55-Document Collection on Autonomous Systems, Governed Knowledge, Scientific Discovery, and Institutional AI
 
-This repository brings together forty-one research, teaching, and professional documents developed by **Alejandro Reynoso** across his work on artificial intelligence, financial systems, institutional knowledge, and governance, including his teaching and research at **Cambridge Judge Business School, University of Cambridge**. The collection investigates a single, increasingly consequential question:
+This repository brings together fifty-five research, teaching, and professional documents developed by **Alejandro Reynoso** across his work on artificial intelligence, financial systems, institutional knowledge, and governance, including his teaching and research at **Cambridge Judge Business School, University of Cambridge**. The collection investigates a single, increasingly consequential question:
 
 > How can artificial intelligence evolve from a system that produces answers into a governed institutional architecture that can perceive, remember, reason, build, act, cooperate, learn from experience, and remain accountable to human authority?
 
-The papers should not be read as forty-one isolated publications. They form a cumulative intellectual journey. The first movement opens the autonomous engine and explains its components. The second turns those ideas into a nine-laboratory experimental curriculum. The third asks how autonomous systems can accumulate institutional knowledge without allowing machine-generated conjecture to become institutional truth, and then follows that question into the future of audit and professional services. The fourth broadens the frame from individual systems to artificial agency, emergent cooperation, heterogeneous intelligence, institutional change, and the education required to govern them. The fifth confronts implementation: the capital expenditure behind frontier AI, the architecture of harnessing, executive procurement, autonomous cyber risk, and the emergence of an autonomous financial institution.
+The papers should not be read as fifty-five isolated publications. They form a cumulative intellectual journey. The first movement opens the autonomous engine and explains its components. The second turns those ideas into a nine-laboratory experimental curriculum. The third asks how autonomous systems can accumulate institutional knowledge without allowing machine-generated conjecture to become institutional truth, and then follows that question into the future of audit and professional services. The fourth broadens the frame from individual systems to artificial agency, emergent cooperation, heterogeneous intelligence, institutional change, and the education required to govern them. The fifth confronts implementation: the capital expenditure behind frontier AI, the architecture of harnessing, executive procurement, autonomous cyber risk, and the emergence of an autonomous financial institution.
+
+The sixth explores scientific discovery, complexity, and the AI outlook. The seventh explains model mechanics and training, and considers human aspirations for AI.
 
 The sequence moves deliberately from **model to system**, from **response to agency**, from **files to governed memory**, from **individual agents to strategic populations**, and from **technical capability to institutional transformation**.
 
@@ -21,6 +23,8 @@ The sequence moves deliberately from **model to system**, from **response to age
 | III. Governed Institutional Intelligence | How can inquiry, navigation, and structured memory create cumulative knowledge and reshape knowledge-intensive institutions? | 25–31 |
 | IV. Agency, Complex Intelligence, and Institutional Response | What changes when AI systems combine heterogeneous forms of intelligence, act autonomously, and cooperate in unexpected ways? | 32–36 |
 | V. Investment, Harnessing, and Institutional Deployment | How should institutions finance, buy, constrain, secure, and operationalize AI at scale? | 37–41 |
+| VI. Scientific Discovery and Advanced Intelligence | How can AI systems investigate problems and extend their representations? | 42–49 |
+| VII. How Intelligence Works and What Humanity Wants | How do models learn and use tools, and what do people want from AI? | 50–55 |
 
 The recommended method is **capstone → focused reading → laboratory → institutional application → synthesis**. Documents 01, 15, and 25 establish the architecture, experimental method, and institutional-knowledge foundation. Documents 32 and 36 explain why the transition to artificial agency requires a broader governance and educational response. Documents 38 and 41 then provide the cross-cutting harness and the culminating financial-institution application. Readers who want to work experimentally should use the sandbox monographs alongside their companion notebooks in the [Autonomous Systems repository](https://github.com/alexdibol/ai_autonomous_systems).
 
@@ -196,7 +200,7 @@ Answers the pedagogical paradox created by increasingly accessible AI: easier in
 
 # Movement V — Investment, Harnessing, and Institutional Deployment
 
-The final movement turns architecture into an investment and operating problem. It begins with the physical and financial infrastructure required to produce frontier intelligence, then explains how that intelligence must be harnessed, procured, and evaluated. A cyber postmortem shows the consequences of capability outrunning controls, and the concluding Uber-to-finance paper recombines systems, agents, knowledge, security, self-improvement, and cooperation into a vision of the autonomous financial institution.
+The fifth movement turns architecture into an investment and operating problem. It begins with the physical and financial infrastructure required to produce frontier intelligence, then explains how that intelligence must be harnessed, procured, and evaluated. A cyber postmortem shows the consequences of capability outrunning controls, and the concluding Uber-to-finance paper recombines systems, agents, knowledge, security, self-improvement, and cooperation into a vision of the autonomous financial institution.
 
 ### 37. [The Anatomy of the Hyperscale AI Capital Expenditure Supercycle](papers/37_the%20investment%20SUPER%20cycle.pdf)
 
@@ -220,6 +224,73 @@ Uses Uber’s 2026 Software Factory as a concrete bridge from production-scale a
 
 ---
 
+# Movement VI — Scientific Discovery and Advanced Intelligence
+
+These readings use mysteries, economic models, mathematics, and physics to examine how artificial systems investigate problems and how the results can be checked.
+
+### 42. [The Escape Room: Blackthorn Manor](papers/42_the_escape_room_blackthorn_manor.pdf)
+
+A Sherlock AI mystery connects a fifteen-cell laboratory with evidence, competing hypotheses, and the architecture of investigation.
+
+### 43. [The Road to Artificial General Intelligence](papers/43_the_road_to_artificial_general_intelligence.pdf)
+
+A thirty-stage laboratory follows an economic institution as changing conditions demand recalibration, new explanations, and new representations.
+
+### 44. [Frontier AI: The Next Financial Crisis?](papers/44_frontier_ai_the_next_financial_crisis.pdf)
+
+A discussion of frontier AI’s potential financial risks, including cyber compromise, synchronized decisions, and supervisory capacity.
+
+### 45. [When AI Met Mathematics’ Greatest Mystery](papers/45_when_ai_met_mathematics_greatest_mystery.pdf)
+
+Uses the Riemann Hypothesis to explore formal verification, mathematical understanding, and the architecture of AI-assisted discovery.
+
+### 46. [Einstein AI](papers/46_einstein_ai.pdf)
+
+Examines how a bounded research workflow can reconstruct the reasoning behind special relativity and test new representations.
+
+### 47. [AI 2027: Six Frontiers of a Changing Civilization](papers/47_ai_2027_six_frontiers.pdf)
+
+Surveys six frontiers spanning science, autonomy, discovery, capital, institutions, and the human experience.
+
+### 48. [P vs NP and the Architecture of Finance](papers/48_p_vs_np_and_the_architecture_of_finance.pdf)
+
+Connects the distinction between finding and checking solutions to optimization, markets, cryptography, and financial trust.
+
+### 49. [Beyond the Axiomatic Frontier](papers/49_beyond_the_axiomatic_frontier.pdf)
+
+Draws lessons from ten scientific-discovery notebooks on generality, epistemic depth, and the design of advanced intelligence.
+
+# Movement VII — How Intelligence Works and What Humanity Wants
+
+These readings explain language-model mechanics, tools, and training, then turn to the aspirations that can guide their use.
+
+### 50. [Understanding My Intelligent Reasoning Partner](papers/50_understanding_my_intelligent_reasoning_partner.pdf)
+
+An interview with Claude Haiku 5.5 introduces the essential mechanics of a language model for finance professionals.
+
+### 51. [How Intelligence Works](papers/51_how_intelligence_works.pdf)
+
+Brings together the road to AI, the mechanics of present-day language models, and the emerging distinction between general and epistemic intelligence.
+
+### 52. [The Engine and the Vehicle](papers/52_the_engine_and_the_vehicle.pdf)
+
+Explains how the Claude application and the Haiku model work together through context, tool selection, and execution loops.
+
+### 53. [Teaching Machines to Use Tools](papers/53_teaching_machines_to_use_tools.pdf)
+
+Explores how models learn to call tools and how readers can build a tool-calling workflow in a Colab notebook.
+
+### 54. [From Text to Judgment](papers/54_from_text_to_judgment.pdf)
+
+Traces language-model training from learning patterns in text through instruction and judgment, including the limits of model knowledge.
+
+### 55. [100 Wishes for Humanity](papers/55_100_wishes_for_humanity.pdf)
+
+A literary journey through university encounters considers what people would ask artificial intelligence to do for humanity.
+
+
+---
+
 ## Thematic reading paths
 
 The numbered sequence provides the cumulative argument, but the collection can also be entered through a specific research or professional objective.
@@ -230,7 +301,10 @@ The numbered sequence provides the cumulative argument, but the collection can a
 | Build governed institutional knowledge | 03, 09–12, 18, 22–31, 38, 41 | How repositories become persistent, provenance-rich, purpose-conditioned, and reversibly evolving institutional memory. |
 | Study cybersecurity and emergent cooperation | 05–08, 12, 21, 26–28, 32–33, 35, 38, 40–41 | Why the security perimeter expands from data and code to objectives, inference paths, agent interaction, coalitions, and system trajectories. |
 | Apply AI to finance and professional services | 11–14, 19, 21–24, 27, 31, 37, 39, 41 | How AI changes research, trading, tax, legal work, investment banking, audit, capital allocation, procurement, and financial operating models. |
-| Design an advanced AI curriculum | 01, 15–24, 30, 34–36, 38–41 | How learners progress from model literacy and experimentation to architectural judgment, institutional governance, and responsibility. |
+| Explore AI-assisted scientific discovery | 42–49 | How research workflows, mathematical verification, and new representations shape discovery. |
+| Understand model training and tools | 50–54 | How language models learn, select tools, and work within applications. |
+| Discuss human aspirations for AI | 44, 47, 55 | How financial risk, future developments, and public hopes inform the direction of AI. |
+| Design an advanced AI curriculum | 01, 15–24, 30, 34–36, 38–41, 50–54 | How learners progress from model literacy and experimentation to architectural judgment, institutional governance, and responsibility. |
 
 ---
 
@@ -239,6 +313,8 @@ The numbered sequence provides the cumulative argument, but the collection can a
 Begin by acquiring the map rather than accumulating isolated concepts. Documents 01, 15, and 25 explain the autonomous system, the laboratory method, and the governed-knowledge architecture. Then pair each focused paper with its companion notebook or application where one exists, paying particular attention to state transitions: what the system read, inferred, proposed, changed, refused, recorded, and authorized.
 
 Next, move beyond individual components. Documents 32–36 explain why autonomous and interacting AI requires new institutional thinking and a broader professional curriculum. Documents 37–41 then force the architecture to confront infrastructure economics, procurement, security, and real operating systems. Throughout the journey, manifests, schemas, provenance records, validation results, approvals, and audit bundles should be treated as part of the intellectual output rather than as administrative residue.
+
+Continue with documents 42–49 for scientific discovery and advanced intelligence, and 50–55 for model mechanics and human aspirations.
 
 Finally, return to documents 38 and 41. Harnessing provides the governance architecture that connects the entire collection; the autonomous-financial-institution paper shows how its components recombine in a knowledge-intensive institution. The purpose of the journey is not to maximize autonomy. It is to understand how increasingly capable artificial systems can become useful without becoming institutionally illegible or unaccountable.
 
